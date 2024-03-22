@@ -1,7 +1,6 @@
-# Computer Vision Map Navigator
-**By Miranda Drummond, Maud Helen Hovland and Samuel Ostweg**
+ **By Miranda Drummond, Maud Helen Hovland and Samuel Ostweg**
 
-## Abstract
+# Abstract
 The Computer Vision Map Navigator enables real-time map navigation using simple hand gestures. It is designed to work seamlessly with just a single RGB camera, making it accessible and easy to use. The system supports both a MediaPipe model and a custom Keras model for gesture recognition, offering robustness and flexibility in different scenarios.
 
 * [Project Requirements](##Project-Requirements)
@@ -14,10 +13,10 @@ The Computer Vision Map Navigator enables real-time map navigation using simple 
 * [Contributions](##Contributions)
 * [Appendices](##Appendices)
 
-## Project Requirements
+# Project Requirements
 * Control Mechanism: Insights into the single-hand control for pan and zoom and real-time interaction capabilities.
 * Evaluation Criteria: Criteria including use of a single RGB camera, application of open source tools, ease of use, and performance metrics.
-## Methodology
+# Methodology
 Description of the approach and technologies used
 Choice of RGB camera and rationale
 Selection of open source tools and libraries
@@ -27,28 +26,28 @@ Initial setup and configuration
 Implementation of gesture recognition algorithms
 Integration with map navigation functionalities
 Challenges faced and solutions implemented
-## System Design
+# System Design
 Architectural overview (include diagrams or flowcharts)
 Description of the gesture recognition system
 Details on map navigation integration
 User interface design and interaction flow
-## Implementation
+# Implementation
 Explanation of the coding process and decision-making
 Highlights of key code segments and their functionality
 Discussion on how the system meets the project requirements
-## Testing and Evaluation
+# Testing and Evaluation
 Testing methodology and environments
 User testing scenarios and outcomes
 Evaluation against project criteria (usability, performance, etc.)
 Feedback summary and improvements made
-## Results
+# Results
 Presentation of the system's capabilities and performance
 Discussion on how the project objectives were achieved
 Any limitations and areas for future work
-## Conclusion
+# Conclusion
 Recap of the project goals and outcomes
 Reflections on the project experience and learnings
 Potential impact and applications of the project
-## Contributions
+# Contributions
 - Miranda: End to end implementation of Keras Model, including model adaptation and syncing controls to pyautogui and then to a google maps link. Writing of Keras model documentation and wiki.
-## Appendices
+# Appendices
