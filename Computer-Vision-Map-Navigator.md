@@ -3,6 +3,8 @@
 # Abstract
 The Computer Vision Map Navigator enables real-time map navigation using simple hand gestures. It is designed to work seamlessly with just a single RGB camera, making it accessible and easy to use. The system supports both a MediaPipe model and a custom Keras model for gesture recognition, offering robustness and flexibility in different scenarios.
 
+# Contents
+
 * [Project Requirements](##Project-Requirements)
 * [Methodology](##Methodology)
 * [System Design](##System-Design)
