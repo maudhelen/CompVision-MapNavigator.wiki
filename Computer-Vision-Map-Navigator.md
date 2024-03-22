@@ -19,6 +19,7 @@ The Computer Vision Map Navigator enables real-time map navigation using simple 
 * Control Mechanism: Insights into the single-hand control for pan and zoom and real-time interaction capabilities.
 * Evaluation Criteria: Criteria including use of a single RGB camera, application of open source tools, ease of use, and performance metrics.
 # Methodology
+Technologies used were python
 Description of the approach and technologies used
 Choice of RGB camera and rationale
 Selection of open source tools and libraries
