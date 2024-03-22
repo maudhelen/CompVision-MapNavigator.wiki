@@ -1,10 +1,9 @@
 # Computer Vision Map Navigator
 **By Miranda Drummond, Maud Helen Hovland and Samuel Ostweg**
 
-### Abstract
-The Computer Vision Map Navigator enables real-time map navigation using simple hand gestures. It is designed to work seamlessly with just a single RGB camera, making it accessible and easy to use. The system supports both the MediaPipe model and a custom Keras model for gesture recognition, offering robustness and flexibility in different scenarios.
+## Abstract
+The Computer Vision Map Navigator enables real-time map navigation using simple hand gestures. It is designed to work seamlessly with just a single RGB camera, making it accessible and easy to use. The system supports both a MediaPipe model and a custom Keras model for gesture recognition, offering robustness and flexibility in different scenarios.
 
-* [Introduction](##introduction)
 * [Project Requirements](##Project-Requirements)
 * [Methodology](##Methodology)
 * [System Design](##System-Design)
@@ -15,10 +14,6 @@ The Computer Vision Map Navigator enables real-time map navigation using simple 
 * [Contributions](##Contributions)
 * [Appendices](##Appendices)
 
-## Introduction
-Background information on map navigation and virtual gestures
-Purpose and significance of the project
-Project objectives and expected outcomes
 ## Project Requirements
 * Control Mechanism: Insights into the single-hand control for pan and zoom and real-time interaction capabilities.
 * Evaluation Criteria: Criteria including use of a single RGB camera, application of open source tools, ease of use, and performance metrics.
@@ -55,9 +50,5 @@ Recap of the project goals and outcomes
 Reflections on the project experience and learnings
 Potential impact and applications of the project
 ## Contributions
-Detailed breakdown of team members' roles and contributions
-Reflections from each team member on their experience
+- Miranda: End to end implementation of Keras Model, including model adaptation and syncing controls to pyautogui and then to a google maps link. Writing of Keras model documentation and wiki.
 ## Appendices
-Additional materials (e.g., code listings, detailed test results, user feedback forms)
-References
-List of all references cited in the report, following a consistent citation style
