@@ -53,4 +53,6 @@ Reflections on the project experience and learnings
 Potential impact and applications of the project
 # Contributions
 - Miranda: End to end implementation of Keras Model, including model adaptation and syncing controls to pyautogui and then to a google maps link. Writing of Keras model documentation and wiki.
+- Samuel: Development of first draft of basic hand navigation (Index finger left = left scroll, Index finger right = right scroll, Index finger up = upwards scroll) using google landmark & pyautogui.
+
 # Appendices
