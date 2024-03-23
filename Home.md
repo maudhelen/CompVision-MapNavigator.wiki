@@ -48,7 +48,8 @@ The Computer Vision Map Navigator enables real-time map navigation using simple 
 - Discusses the potential impact of such technologies in making digital navigation more accessible and interactive.
 # Contributions
 - Miranda: End to end implementation of Keras Model, including model adaptation and syncing controls to pyautogui and then to a google maps link. Writing of Keras model documentation and wiki.
-- Samuel: Development of first draft of basic hand navigation (Index finger left = left scroll, Index finger right = right scroll, Index finger up = upwards scroll) using google landmark & pyautogui.
+- Samuel: Development of first draft of basic hand navigation (Index finger left = left scroll, Index finger right = right scroll, Index finger up = upwards scroll) using google landmark & pyautogui. Also brought contributions for potential join illustration in camera.
+- Maud: implemented the full landmark model with help from intial logic from Samuel and connected problem to the execution in terms of intuitive hand signals.
 
 # Appendices
 Link to the original [model](https://github.com/kinivi/hand-gesture-recognition-mediapipe) which was modified for the keras model implementation.
